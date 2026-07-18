@@ -338,6 +338,75 @@ html,body{height:100%;overflow:hidden;font-family:'Inter',sans-serif;background:
 .tt-status-lbl[data-status="disponible"] input { accent-color: var(--gr); }
 .tt-status-lbl[data-status="reservado"] input { accent-color: var(--yw); }
 .tt-status-lbl[data-status="vendido"] input { accent-color: var(--rd); }
+/* ORIENTATION WARNING FOR MOBILE PORTRAIT */
+#rotate-warning {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: #0f172a;
+  z-index: 99999;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #tx;
+  text-align: center;
+  padding: 30px;
+  font-family: inherit;
+}
+#rotate-warning h2 { font-size: 20px; margin: 15px 0 8px 0; font-weight: 800; color: #fff; }
+#rotate-warning p { font-size: 13px; color: var(--mt); max-width: 280px; line-height: 1.5; }
+.phone-icon {
+  width: 50px; height: 50px;
+  animation: rotate-phone 2s infinite ease-in-out;
+  color: var(--ac);
+}
+@keyframes rotate-phone {
+  0% { transform: rotate(0deg); }
+  50% { transform: rotate(90deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Mostrar advertencia en celulares orientados verticalmente */
+@media (orientation: portrait) and (max-width: 950px) {
+  #rotate-warning { display: flex; }
+}
+
+/* Optimizar interfaz para pantallas horizontales angostas (celulares en landscape) */
+@media (max-height: 520px) {
+  :root {
+    --H: 44px;
+    --SB: 230px;
+  }
+  .bar { gap: 8px; padding: 0 10px; }
+  .brand { gap: 6px; }
+  .bn { font-size: 13px; }
+  .bs { font-size: 9px; padding: 1px 6px; }
+  .fb { padding: 4px 10px; font-size: 10px; }
+  #btn-publish { margin-left: 6px !important; }
+  .sb { padding: 10px; gap: 8px; }
+  .sc { padding: 6px; }
+  .sn { font-size: 14px; }
+  .sl { font-size: 8px; }
+  .det { gap: 6px; }
+  .d-head { margin-bottom: 2px; }
+  .d-title { font-size: 13px; }
+  .d-badge { padding: 1px 6px; font-size: 8px; }
+  .d-grid { gap: 4px; }
+  .df { padding: 6px 8px; }
+  .dl { font-size: 8px; }
+  .dv { font-size: 11px; }
+  .dv.ac { font-size: 12px !important; }
+  .cta { padding: 7px; font-size: 10px; margin-top: 4px !important; }
+  #mw { padding: 15px; }
+  
+  /* Ajustar tooltip para pantallas bajas */
+  #tt { padding: 10px 12px; min-width: 170px; }
+  .tt-title { font-size: 11px; }
+  .tt-badge { font-size: 8px; padding: 1px 6px; }
+  .tt-row { padding: 2px 0; font-size: 10px; }
+  .tt-status-grp { gap: 4px; margin-top: 4px; padding-top: 4px; }
+  .tt-status-lbl { font-size: 10px; gap: 6px; }
+}
 
 @media print {
   body, html { background: #fff !important; color: #000 !important; height: auto !important; overflow: visible !important; }
@@ -350,6 +419,15 @@ html,body{height:100%;overflow:hidden;font-family:'Inter',sans-serif;background:
 </style>
 </head>
 <body>
+
+<div id="rotate-warning">
+  <svg class="phone-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+    <path d="M12 18h.01"/>
+  </svg>
+  <h2>Por favor, gira tu celular</h2>
+  <p>Para ver el mapa completo e interactuar con los lotes, necesitas usar tu pantalla en modo horizontal (Landscape).</p>
+</div>
 
 <header class="bar">
   <div class="brand">
