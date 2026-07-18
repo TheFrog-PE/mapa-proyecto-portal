@@ -1,0 +1,13 @@
+{
+  "name": "mapa-interactivo-lotes",
+  "version": "1.0.0",
+  "description": "Plano interactivo de lotes con panel de administración",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

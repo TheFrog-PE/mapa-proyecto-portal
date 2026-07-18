@@ -3,8 +3,8 @@ const fs = require('fs');
 const path = require('path');
 const url = require('url');
 
-const PORT = 8080;
-const PUBLIC_DIR = 'd:/mapa-interactivo';
+const PORT = process.env.PORT || 8080;
+const PUBLIC_DIR = __dirname;
 const STATUS_FILE = path.join(PUBLIC_DIR, 'publish_status.json');
 
 // Initialize publish status if not exists
