@@ -1,0 +1,3642 @@
+{
+  "lot-LWPOLYLINE17788": {
+    "id": "lot-LWPOLYLINE17788",
+    "shapeIdx": "LWPOLYLINE17788",
+    "num": 1,
+    "manzana": "A",
+    "label": "Mz. A — Lote 01",
+    "areaM2": 89.05,
+    "areaStr": "89.05 m²",
+    "frente": 6.3,
+    "fondo": 14.4,
+    "frenteStr": "6.3 m",
+    "fondoStr": "14.4 m",
+    "cx": 1700,
+    "cy": 929,
+    "type": "polygon",
+    "points": [
+      [
+        1652.633,
+        854.59
+      ],
+      [
+        1723.166,
+        843.286
+      ],
+      [
+        1748.093,
+        998.827
+      ],
+      [
+        1678.428,
+        1015.544
+      ],
+      [
+        1652.633,
+        854.59
+      ]
+    ],
+    "rawPoints": "1652.633,854.59 1723.166,843.286 1748.093,998.827 1678.428,1015.544 1652.633,854.59",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17789": {
+    "id": "lot-LWPOLYLINE17789",
+    "shapeIdx": "LWPOLYLINE17789",
+    "num": 5,
+    "manzana": "A",
+    "label": "Mz. A — Lote 05",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 1466,
+    "cy": 853,
+    "type": "polygon",
+    "points": [
+      [
+        1545.362,
+        808.623
+      ],
+      [
+        1555.23,
+        870.2
+      ],
+      [
+        1387.294,
+        897.113
+      ],
+      [
+        1377.426,
+        835.537
+      ],
+      [
+        1545.362,
+        808.623
+      ]
+    ],
+    "rawPoints": "1545.362,808.623 1555.23,870.2 1387.294,897.113 1377.426,835.537 1545.362,808.623",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17790": {
+    "id": "lot-LWPOLYLINE17790",
+    "shapeIdx": "LWPOLYLINE17790",
+    "num": 7,
+    "manzana": "A",
+    "label": "Mz. A — Lote 07",
+    "areaM2": 86.42,
+    "areaStr": "86.42 m²",
+    "frente": 5.8,
+    "fondo": 15,
+    "frenteStr": "5.8 m",
+    "fondoStr": "15 m",
+    "cx": 1446,
+    "cy": 728,
+    "type": "polygon",
+    "points": [
+      [
+        1525.157,
+        682.546
+      ],
+      [
+        1535.494,
+        747.047
+      ],
+      [
+        1367.558,
+        773.961
+      ],
+      [
+        1357.221,
+        709.46
+      ],
+      [
+        1525.157,
+        682.546
+      ]
+    ],
+    "rawPoints": "1525.157,682.546 1535.494,747.047 1367.558,773.961 1357.221,709.46 1525.157,682.546",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17791": {
+    "id": "lot-LWPOLYLINE17791",
+    "shapeIdx": "LWPOLYLINE17791",
+    "num": 8,
+    "manzana": "A",
+    "label": "Mz. A — Lote 08",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1436,
+    "cy": 662,
+    "type": "polygon",
+    "points": [
+      [
+        1514.391,
+        615.372
+      ],
+      [
+        1525.157,
+        682.546
+      ],
+      [
+        1357.221,
+        709.46
+      ],
+      [
+        1346.455,
+        642.285
+      ],
+      [
+        1514.391,
+        615.372
+      ]
+    ],
+    "rawPoints": "1514.391,615.372 1525.157,682.546 1357.221,709.46 1346.455,642.285 1514.391,615.372",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17792": {
+    "id": "lot-LWPOLYLINE17792",
+    "shapeIdx": "LWPOLYLINE17792",
+    "num": 9,
+    "manzana": "A",
+    "label": "Mz. A — Lote 09",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1425,
+    "cy": 595,
+    "type": "polygon",
+    "points": [
+      [
+        1503.626,
+        548.197
+      ],
+      [
+        1514.391,
+        615.372
+      ],
+      [
+        1346.455,
+        642.285
+      ],
+      [
+        1335.69,
+        575.111
+      ],
+      [
+        1503.626,
+        548.197
+      ]
+    ],
+    "rawPoints": "1503.626,548.197 1514.391,615.372 1346.455,642.285 1335.69,575.111 1503.626,548.197",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17793": {
+    "id": "lot-LWPOLYLINE17793",
+    "shapeIdx": "LWPOLYLINE17793",
+    "num": 10,
+    "manzana": "A",
+    "label": "Mz. A — Lote 10",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1414,
+    "cy": 528,
+    "type": "polygon",
+    "points": [
+      [
+        1492.86,
+        481.023
+      ],
+      [
+        1503.626,
+        548.197
+      ],
+      [
+        1335.69,
+        575.111
+      ],
+      [
+        1324.924,
+        507.937
+      ],
+      [
+        1492.86,
+        481.023
+      ]
+    ],
+    "rawPoints": "1492.86,481.023 1503.626,548.197 1335.69,575.111 1324.924,507.937 1492.86,481.023",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17794": {
+    "id": "lot-LWPOLYLINE17794",
+    "shapeIdx": "LWPOLYLINE17794",
+    "num": 11,
+    "manzana": "A",
+    "label": "Mz. A — Lote 11",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1404,
+    "cy": 461,
+    "type": "polygon",
+    "points": [
+      [
+        1482.095,
+        413.849
+      ],
+      [
+        1492.86,
+        481.023
+      ],
+      [
+        1324.924,
+        507.937
+      ],
+      [
+        1314.159,
+        440.762
+      ],
+      [
+        1482.095,
+        413.849
+      ]
+    ],
+    "rawPoints": "1482.095,413.849 1492.86,481.023 1324.924,507.937 1314.159,440.762 1482.095,413.849",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17795": {
+    "id": "lot-LWPOLYLINE17795",
+    "shapeIdx": "LWPOLYLINE17795",
+    "num": 12,
+    "manzana": "A",
+    "label": "Mz. A — Lote 12",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1393,
+    "cy": 394,
+    "type": "polygon",
+    "points": [
+      [
+        1471.329,
+        346.674
+      ],
+      [
+        1482.095,
+        413.849
+      ],
+      [
+        1314.159,
+        440.762
+      ],
+      [
+        1303.393,
+        373.588
+      ],
+      [
+        1471.329,
+        346.674
+      ]
+    ],
+    "rawPoints": "1471.329,346.674 1482.095,413.849 1314.159,440.762 1303.393,373.588 1471.329,346.674",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17796": {
+    "id": "lot-LWPOLYLINE17796",
+    "shapeIdx": "LWPOLYLINE17796",
+    "num": 13,
+    "manzana": "A",
+    "label": "Mz. A — Lote 13",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1382,
+    "cy": 327,
+    "type": "polygon",
+    "points": [
+      [
+        1460.564,
+        279.5
+      ],
+      [
+        1471.329,
+        346.674
+      ],
+      [
+        1303.393,
+        373.588
+      ],
+      [
+        1292.628,
+        306.414
+      ],
+      [
+        1460.564,
+        279.5
+      ]
+    ],
+    "rawPoints": "1460.564,279.5 1471.329,346.674 1303.393,373.588 1292.628,306.414 1460.564,279.5",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17797": {
+    "id": "lot-LWPOLYLINE17797",
+    "shapeIdx": "LWPOLYLINE17797",
+    "num": 15,
+    "manzana": "A",
+    "label": "Mz. A — Lote 15",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 1634,
+    "cy": 826,
+    "type": "polygon",
+    "points": [
+      [
+        1713.298,
+        781.71
+      ],
+      [
+        1723.166,
+        843.286
+      ],
+      [
+        1555.23,
+        870.2
+      ],
+      [
+        1545.362,
+        808.623
+      ],
+      [
+        1713.298,
+        781.71
+      ]
+    ],
+    "rawPoints": "1713.298,781.71 1723.166,843.286 1555.23,870.2 1545.362,808.623 1713.298,781.71",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17798": {
+    "id": "lot-LWPOLYLINE17798",
+    "shapeIdx": "LWPOLYLINE17798",
+    "num": 17,
+    "manzana": "A",
+    "label": "Mz. A — Lote 17",
+    "areaM2": 86.42,
+    "areaStr": "86.42 m²",
+    "frente": 5.8,
+    "fondo": 15,
+    "frenteStr": "5.8 m",
+    "fondoStr": "15 m",
+    "cx": 1614,
+    "cy": 701,
+    "type": "polygon",
+    "points": [
+      [
+        1693.092,
+        655.632
+      ],
+      [
+        1703.429,
+        720.133
+      ],
+      [
+        1535.494,
+        747.047
+      ],
+      [
+        1525.157,
+        682.546
+      ],
+      [
+        1693.092,
+        655.632
+      ]
+    ],
+    "rawPoints": "1693.092,655.632 1703.429,720.133 1535.494,747.047 1525.157,682.546 1693.092,655.632",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17799": {
+    "id": "lot-LWPOLYLINE17799",
+    "shapeIdx": "LWPOLYLINE17799",
+    "num": 18,
+    "manzana": "A",
+    "label": "Mz. A — Lote 18",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1604,
+    "cy": 636,
+    "type": "polygon",
+    "points": [
+      [
+        1682.327,
+        588.458
+      ],
+      [
+        1693.092,
+        655.632
+      ],
+      [
+        1525.157,
+        682.546
+      ],
+      [
+        1514.391,
+        615.372
+      ],
+      [
+        1682.327,
+        588.458
+      ]
+    ],
+    "rawPoints": "1682.327,588.458 1693.092,655.632 1525.157,682.546 1514.391,615.372 1682.327,588.458",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17800": {
+    "id": "lot-LWPOLYLINE17800",
+    "shapeIdx": "LWPOLYLINE17800",
+    "num": 19,
+    "manzana": "A",
+    "label": "Mz. A — Lote 19",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1593,
+    "cy": 568,
+    "type": "polygon",
+    "points": [
+      [
+        1671.561,
+        521.284
+      ],
+      [
+        1682.327,
+        588.458
+      ],
+      [
+        1514.391,
+        615.372
+      ],
+      [
+        1503.626,
+        548.197
+      ],
+      [
+        1671.561,
+        521.284
+      ]
+    ],
+    "rawPoints": "1671.561,521.284 1682.327,588.458 1514.391,615.372 1503.626,548.197 1671.561,521.284",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17801": {
+    "id": "lot-LWPOLYLINE17801",
+    "shapeIdx": "LWPOLYLINE17801",
+    "num": 20,
+    "manzana": "A",
+    "label": "Mz. A — Lote 20",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1582,
+    "cy": 501,
+    "type": "polygon",
+    "points": [
+      [
+        1660.796,
+        454.109
+      ],
+      [
+        1671.561,
+        521.284
+      ],
+      [
+        1503.626,
+        548.197
+      ],
+      [
+        1492.86,
+        481.023
+      ],
+      [
+        1660.796,
+        454.109
+      ]
+    ],
+    "rawPoints": "1660.796,454.109 1671.561,521.284 1503.626,548.197 1492.86,481.023 1660.796,454.109",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17802": {
+    "id": "lot-LWPOLYLINE17802",
+    "shapeIdx": "LWPOLYLINE17802",
+    "num": 21,
+    "manzana": "A",
+    "label": "Mz. A — Lote 21",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1571,
+    "cy": 434,
+    "type": "polygon",
+    "points": [
+      [
+        1650.031,
+        386.935
+      ],
+      [
+        1660.796,
+        454.109
+      ],
+      [
+        1492.86,
+        481.023
+      ],
+      [
+        1482.095,
+        413.849
+      ],
+      [
+        1650.031,
+        386.935
+      ]
+    ],
+    "rawPoints": "1650.031,386.935 1660.796,454.109 1492.86,481.023 1482.095,413.849 1650.031,386.935",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17803": {
+    "id": "lot-LWPOLYLINE17803",
+    "shapeIdx": "LWPOLYLINE17803",
+    "num": 22,
+    "manzana": "A",
+    "label": "Mz. A — Lote 22",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1561,
+    "cy": 367,
+    "type": "polygon",
+    "points": [
+      [
+        1639.265,
+        319.761
+      ],
+      [
+        1650.031,
+        386.935
+      ],
+      [
+        1482.095,
+        413.849
+      ],
+      [
+        1471.329,
+        346.674
+      ],
+      [
+        1639.265,
+        319.761
+      ]
+    ],
+    "rawPoints": "1639.265,319.761 1650.031,386.935 1482.095,413.849 1471.329,346.674 1639.265,319.761",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17804": {
+    "id": "lot-LWPOLYLINE17804",
+    "shapeIdx": "LWPOLYLINE17804",
+    "num": 23,
+    "manzana": "A",
+    "label": "Mz. A — Lote 23",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1550,
+    "cy": 300,
+    "type": "polygon",
+    "points": [
+      [
+        1628.5,
+        252.586
+      ],
+      [
+        1639.265,
+        319.761
+      ],
+      [
+        1471.329,
+        346.674
+      ],
+      [
+        1460.564,
+        279.5
+      ],
+      [
+        1628.5,
+        252.586
+      ]
+    ],
+    "rawPoints": "1628.5,252.586 1639.265,319.761 1471.329,346.674 1460.564,279.5 1628.5,252.586",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17805": {
+    "id": "lot-LWPOLYLINE17805",
+    "shapeIdx": "LWPOLYLINE17805",
+    "num": 14,
+    "manzana": "A",
+    "label": "Mz. A — Lote 14",
+    "areaM2": 102.2,
+    "areaStr": "102.2 m²",
+    "frente": 15,
+    "fondo": 7.3,
+    "frenteStr": "15 m",
+    "fondoStr": "7.3 m",
+    "cx": 1370,
+    "cy": 258,
+    "type": "polygon",
+    "points": [
+      [
+        1279.473,
+        224.327
+      ],
+      [
+        1449.27,
+        209.027
+      ],
+      [
+        1460.564,
+        279.5
+      ],
+      [
+        1292.628,
+        306.414
+      ],
+      [
+        1279.473,
+        224.327
+      ]
+    ],
+    "rawPoints": "1279.473,224.327 1449.27,209.027 1460.564,279.5 1292.628,306.414 1279.473,224.327",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17806": {
+    "id": "lot-LWPOLYLINE17806",
+    "shapeIdx": "LWPOLYLINE17806",
+    "num": 24,
+    "manzana": "A",
+    "label": "Mz. A — Lote 24",
+    "areaM2": 86.64,
+    "areaStr": "86.64 m²",
+    "frente": 5.3,
+    "fondo": 15,
+    "frenteStr": "5.3 m",
+    "fondoStr": "15 m",
+    "cx": 1539,
+    "cy": 237,
+    "type": "polygon",
+    "points": [
+      [
+        1619.067,
+        193.726
+      ],
+      [
+        1628.5,
+        252.586
+      ],
+      [
+        1460.564,
+        279.5
+      ],
+      [
+        1449.27,
+        209.027
+      ],
+      [
+        1619.067,
+        193.726
+      ]
+    ],
+    "rawPoints": "1619.067,193.726 1628.5,252.586 1460.564,279.5 1449.27,209.027 1619.067,193.726",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17807": {
+    "id": "lot-LWPOLYLINE17807",
+    "shapeIdx": "LWPOLYLINE17807",
+    "num": 1,
+    "manzana": "B",
+    "label": "Mz. B — Lote 01",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 998,
+    "cy": 728,
+    "type": "polygon",
+    "points": [
+      [
+        1077.014,
+        680.703
+      ],
+      [
+        1087.779,
+        747.877
+      ],
+      [
+        919.843,
+        774.791
+      ],
+      [
+        909.078,
+        707.617
+      ],
+      [
+        1077.014,
+        680.703
+      ]
+    ],
+    "rawPoints": "1077.014,680.703 1087.779,747.877 919.843,774.791 909.078,707.617 1077.014,680.703",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17808": {
+    "id": "lot-LWPOLYLINE17808",
+    "shapeIdx": "LWPOLYLINE17808",
+    "num": 2,
+    "manzana": "B",
+    "label": "Mz. B — Lote 02",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 988,
+    "cy": 661,
+    "type": "polygon",
+    "points": [
+      [
+        1066.248,
+        613.529
+      ],
+      [
+        1077.014,
+        680.703
+      ],
+      [
+        909.078,
+        707.617
+      ],
+      [
+        898.312,
+        640.442
+      ],
+      [
+        1066.248,
+        613.529
+      ]
+    ],
+    "rawPoints": "1066.248,613.529 1077.014,680.703 909.078,707.617 898.312,640.442 1066.248,613.529",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17809": {
+    "id": "lot-LWPOLYLINE17809",
+    "shapeIdx": "LWPOLYLINE17809",
+    "num": 3,
+    "manzana": "B",
+    "label": "Mz. B — Lote 03",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 977,
+    "cy": 593,
+    "type": "polygon",
+    "points": [
+      [
+        1055.483,
+        546.354
+      ],
+      [
+        1066.248,
+        613.529
+      ],
+      [
+        898.312,
+        640.442
+      ],
+      [
+        887.547,
+        573.268
+      ],
+      [
+        1055.483,
+        546.354
+      ]
+    ],
+    "rawPoints": "1055.483,546.354 1066.248,613.529 898.312,640.442 887.547,573.268 1055.483,546.354",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17810": {
+    "id": "lot-LWPOLYLINE17810",
+    "shapeIdx": "LWPOLYLINE17810",
+    "num": 15,
+    "manzana": "C",
+    "label": "Mz. C — Lote 15",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 736,
+    "cy": 809,
+    "type": "polygon",
+    "points": [
+      [
+        814.934,
+        765.059
+      ],
+      [
+        824.803,
+        826.635
+      ],
+      [
+        656.867,
+        853.549
+      ],
+      [
+        646.999,
+        791.973
+      ],
+      [
+        814.934,
+        765.059
+      ]
+    ],
+    "rawPoints": "814.934,765.059 824.803,826.635 656.867,853.549 646.999,791.973 814.934,765.059",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17811": {
+    "id": "lot-LWPOLYLINE17811",
+    "shapeIdx": "LWPOLYLINE17811",
+    "num": 6,
+    "manzana": "C",
+    "label": "Mz. C — Lote 06",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 568,
+    "cy": 833,
+    "type": "polygon",
+    "points": [
+      [
+        646.101,
+        786.375
+      ],
+      [
+        656.867,
+        853.549
+      ],
+      [
+        488.931,
+        880.463
+      ],
+      [
+        478.166,
+        813.288
+      ],
+      [
+        646.101,
+        786.375
+      ]
+    ],
+    "rawPoints": "646.101,786.375 656.867,853.549 488.931,880.463 478.166,813.288 646.101,786.375",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17812": {
+    "id": "lot-LWPOLYLINE17812",
+    "shapeIdx": "LWPOLYLINE17812",
+    "num": 7,
+    "manzana": "C",
+    "label": "Mz. C — Lote 07",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 557,
+    "cy": 766,
+    "type": "polygon",
+    "points": [
+      [
+        635.336,
+        719.2
+      ],
+      [
+        646.101,
+        786.375
+      ],
+      [
+        478.166,
+        813.288
+      ],
+      [
+        467.4,
+        746.114
+      ],
+      [
+        635.336,
+        719.2
+      ]
+    ],
+    "rawPoints": "635.336,719.2 646.101,786.375 478.166,813.288 467.4,746.114 635.336,719.2",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17813": {
+    "id": "lot-LWPOLYLINE17813",
+    "shapeIdx": "LWPOLYLINE17813",
+    "num": 8,
+    "manzana": "C",
+    "label": "Mz. C — Lote 08",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 546,
+    "cy": 699,
+    "type": "polygon",
+    "points": [
+      [
+        624.57,
+        652.026
+      ],
+      [
+        635.336,
+        719.2
+      ],
+      [
+        467.4,
+        746.114
+      ],
+      [
+        456.635,
+        678.94
+      ],
+      [
+        624.57,
+        652.026
+      ]
+    ],
+    "rawPoints": "624.57,652.026 635.336,719.2 467.4,746.114 456.635,678.94 624.57,652.026",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17814": {
+    "id": "lot-LWPOLYLINE17814",
+    "shapeIdx": "LWPOLYLINE17814",
+    "num": 2,
+    "manzana": "A",
+    "label": "Mz. A — Lote 02",
+    "areaM2": 89.12,
+    "areaStr": "89.12 m²",
+    "frente": 14.4,
+    "fondo": 6.1,
+    "frenteStr": "14.4 m",
+    "fondoStr": "6.1 m",
+    "cx": 1631,
+    "cy": 943,
+    "type": "polygon",
+    "points": [
+      [
+        1652.633,
+        854.59
+      ],
+      [
+        1678.428,
+        1015.544
+      ],
+      [
+        1610.974,
+        1031.73
+      ],
+      [
+        1584.339,
+        865.535
+      ],
+      [
+        1652.633,
+        854.59
+      ]
+    ],
+    "rawPoints": "1652.633,854.59 1678.428,1015.544 1610.974,1031.73 1584.339,865.535 1652.633,854.59",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17815": {
+    "id": "lot-LWPOLYLINE17815",
+    "shapeIdx": "LWPOLYLINE17815",
+    "num": 3,
+    "manzana": "A",
+    "label": "Mz. A — Lote 03",
+    "areaM2": 90.45,
+    "areaStr": "90.45 m²",
+    "frente": 6,
+    "fondo": 15.3,
+    "frenteStr": "6 m",
+    "fondoStr": "15.3 m",
+    "cx": 1564,
+    "cy": 957,
+    "type": "polygon",
+    "points": [
+      [
+        1517.165,
+        876.3
+      ],
+      [
+        1584.339,
+        865.535
+      ],
+      [
+        1610.974,
+        1031.73
+      ],
+      [
+        1544.626,
+        1047.651
+      ],
+      [
+        1517.165,
+        876.3
+      ]
+    ],
+    "rawPoints": "1517.165,876.3 1584.339,865.535 1610.974,1031.73 1544.626,1047.651 1517.165,876.3",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17816": {
+    "id": "lot-LWPOLYLINE17816",
+    "shapeIdx": "LWPOLYLINE17816",
+    "num": 4,
+    "manzana": "A",
+    "label": "Mz. A — Lote 04",
+    "areaM2": 90.06,
+    "areaStr": "90.06 m²",
+    "frente": 5.8,
+    "fondo": 15.8,
+    "frenteStr": "5.8 m",
+    "fondoStr": "15.8 m",
+    "cx": 1498,
+    "cy": 970,
+    "type": "polygon",
+    "points": [
+      [
+        1452.23,
+        886.707
+      ],
+      [
+        1517.165,
+        876.3
+      ],
+      [
+        1544.626,
+        1047.651
+      ],
+      [
+        1480.489,
+        1063.041
+      ],
+      [
+        1452.23,
+        886.707
+      ]
+    ],
+    "rawPoints": "1452.23,886.707 1517.165,876.3 1544.626,1047.651 1480.489,1063.041 1452.23,886.707",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17817": {
+    "id": "lot-LWPOLYLINE17817",
+    "shapeIdx": "LWPOLYLINE17817",
+    "num": 2,
+    "manzana": "D",
+    "label": "Mz. D — Lote 02",
+    "areaM2": 91.53,
+    "areaStr": "91.53 m²",
+    "frente": 5.7,
+    "fondo": 15,
+    "frenteStr": "5.7 m",
+    "fondoStr": "15 m",
+    "cx": 363,
+    "cy": 1282,
+    "type": "polygon",
+    "points": [
+      [
+        442.018,
+        1232.615
+      ],
+      [
+        452.245,
+        1296.43
+      ],
+      [
+        285.751,
+        1332.34
+      ],
+      [
+        274.082,
+        1259.528
+      ],
+      [
+        442.018,
+        1232.615
+      ]
+    ],
+    "rawPoints": "442.018,1232.615 452.245,1296.43 285.751,1332.34 274.082,1259.528 442.018,1232.615",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17818": {
+    "id": "lot-LWPOLYLINE17818",
+    "shapeIdx": "LWPOLYLINE17818",
+    "num": 3,
+    "manzana": "D",
+    "label": "Mz. D — Lote 03",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 353,
+    "cy": 1212,
+    "type": "polygon",
+    "points": [
+      [
+        431.253,
+        1165.44
+      ],
+      [
+        442.018,
+        1232.615
+      ],
+      [
+        274.082,
+        1259.528
+      ],
+      [
+        263.317,
+        1192.354
+      ],
+      [
+        431.253,
+        1165.44
+      ]
+    ],
+    "rawPoints": "431.253,1165.44 442.018,1232.615 274.082,1259.528 263.317,1192.354 431.253,1165.44",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17819": {
+    "id": "lot-LWPOLYLINE17819",
+    "shapeIdx": "LWPOLYLINE17819",
+    "num": 4,
+    "manzana": "D",
+    "label": "Mz. D — Lote 04",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 342,
+    "cy": 1145,
+    "type": "polygon",
+    "points": [
+      [
+        420.487,
+        1098.266
+      ],
+      [
+        431.253,
+        1165.44
+      ],
+      [
+        263.317,
+        1192.354
+      ],
+      [
+        252.551,
+        1125.18
+      ],
+      [
+        420.487,
+        1098.266
+      ]
+    ],
+    "rawPoints": "420.487,1098.266 431.253,1165.44 263.317,1192.354 252.551,1125.18 420.487,1098.266",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17820": {
+    "id": "lot-LWPOLYLINE17820",
+    "shapeIdx": "LWPOLYLINE17820",
+    "num": 5,
+    "manzana": "D",
+    "label": "Mz. D — Lote 05",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 331,
+    "cy": 1078,
+    "type": "polygon",
+    "points": [
+      [
+        409.722,
+        1031.092
+      ],
+      [
+        420.487,
+        1098.266
+      ],
+      [
+        252.551,
+        1125.18
+      ],
+      [
+        241.786,
+        1058.005
+      ],
+      [
+        409.722,
+        1031.092
+      ]
+    ],
+    "rawPoints": "409.722,1031.092 420.487,1098.266 252.551,1125.18 241.786,1058.005 409.722,1031.092",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17821": {
+    "id": "lot-LWPOLYLINE17821",
+    "shapeIdx": "LWPOLYLINE17821",
+    "num": 6,
+    "manzana": "D",
+    "label": "Mz. D — Lote 06",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 320,
+    "cy": 1011,
+    "type": "polygon",
+    "points": [
+      [
+        398.956,
+        963.917
+      ],
+      [
+        409.722,
+        1031.092
+      ],
+      [
+        241.786,
+        1058.005
+      ],
+      [
+        231.02,
+        990.831
+      ],
+      [
+        398.956,
+        963.917
+      ]
+    ],
+    "rawPoints": "398.956,963.917 409.722,1031.092 241.786,1058.005 231.02,990.831 398.956,963.917",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17822": {
+    "id": "lot-LWPOLYLINE17822",
+    "shapeIdx": "LWPOLYLINE17822",
+    "num": 7,
+    "manzana": "D",
+    "label": "Mz. D — Lote 07",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 310,
+    "cy": 944,
+    "type": "polygon",
+    "points": [
+      [
+        388.191,
+        896.743
+      ],
+      [
+        398.956,
+        963.917
+      ],
+      [
+        231.02,
+        990.831
+      ],
+      [
+        220.255,
+        923.657
+      ],
+      [
+        388.191,
+        896.743
+      ]
+    ],
+    "rawPoints": "388.191,896.743 398.956,963.917 231.02,990.831 220.255,923.657 388.191,896.743",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17823": {
+    "id": "lot-LWPOLYLINE17823",
+    "shapeIdx": "LWPOLYLINE17823",
+    "num": 8,
+    "manzana": "D",
+    "label": "Mz. D — Lote 08",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 299,
+    "cy": 877,
+    "type": "polygon",
+    "points": [
+      [
+        377.425,
+        829.569
+      ],
+      [
+        388.191,
+        896.743
+      ],
+      [
+        220.255,
+        923.657
+      ],
+      [
+        209.49,
+        856.482
+      ],
+      [
+        377.425,
+        829.569
+      ]
+    ],
+    "rawPoints": "377.425,829.569 388.191,896.743 220.255,923.657 209.49,856.482 377.425,829.569",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17824": {
+    "id": "lot-LWPOLYLINE17824",
+    "shapeIdx": "LWPOLYLINE17824",
+    "num": 9,
+    "manzana": "D",
+    "label": "Mz. D — Lote 09",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 288,
+    "cy": 809,
+    "type": "polygon",
+    "points": [
+      [
+        366.66,
+        762.394
+      ],
+      [
+        377.425,
+        829.569
+      ],
+      [
+        209.49,
+        856.482
+      ],
+      [
+        198.724,
+        789.308
+      ],
+      [
+        366.66,
+        762.394
+      ]
+    ],
+    "rawPoints": "366.66,762.394 377.425,829.569 209.49,856.482 198.724,789.308 366.66,762.394",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17825": {
+    "id": "lot-LWPOLYLINE17825",
+    "shapeIdx": "LWPOLYLINE17825",
+    "num": 10,
+    "manzana": "D",
+    "label": "Mz. D — Lote 10",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 277,
+    "cy": 742,
+    "type": "polygon",
+    "points": [
+      [
+        355.894,
+        695.22
+      ],
+      [
+        366.66,
+        762.394
+      ],
+      [
+        198.724,
+        789.308
+      ],
+      [
+        187.959,
+        722.134
+      ],
+      [
+        355.894,
+        695.22
+      ]
+    ],
+    "rawPoints": "355.894,695.22 366.66,762.394 198.724,789.308 187.959,722.134 355.894,695.22",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17826": {
+    "id": "lot-LWPOLYLINE17826",
+    "shapeIdx": "LWPOLYLINE17826",
+    "num": 11,
+    "manzana": "D",
+    "label": "Mz. D — Lote 11",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 267,
+    "cy": 675,
+    "type": "polygon",
+    "points": [
+      [
+        345.129,
+        628.046
+      ],
+      [
+        355.894,
+        695.22
+      ],
+      [
+        187.959,
+        722.134
+      ],
+      [
+        177.193,
+        654.959
+      ],
+      [
+        345.129,
+        628.046
+      ]
+    ],
+    "rawPoints": "345.129,628.046 355.894,695.22 187.959,722.134 177.193,654.959 345.129,628.046",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17827": {
+    "id": "lot-LWPOLYLINE17827",
+    "shapeIdx": "LWPOLYLINE17827",
+    "num": 12,
+    "manzana": "D",
+    "label": "Mz. D — Lote 12",
+    "areaM2": 87,
+    "areaStr": "87 m²",
+    "frente": 5.8,
+    "fondo": 15,
+    "frenteStr": "5.8 m",
+    "fondoStr": "15 m",
+    "cx": 256,
+    "cy": 609,
+    "type": "polygon",
+    "points": [
+      [
+        334.722,
+        563.111
+      ],
+      [
+        345.129,
+        628.046
+      ],
+      [
+        177.193,
+        654.959
+      ],
+      [
+        166.787,
+        590.024
+      ],
+      [
+        334.722,
+        563.111
+      ]
+    ],
+    "rawPoints": "334.722,563.111 345.129,628.046 177.193,654.959 166.787,590.024 334.722,563.111",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17828": {
+    "id": "lot-LWPOLYLINE17828",
+    "shapeIdx": "LWPOLYLINE17828",
+    "num": 16,
+    "manzana": "D",
+    "label": "Mz. D — Lote 16",
+    "areaM2": 83.28,
+    "areaStr": "83.28 m²",
+    "frente": 5,
+    "fondo": 15,
+    "frenteStr": "5 m",
+    "fondoStr": "15 m",
+    "cx": 214,
+    "cy": 355,
+    "type": "polygon",
+    "points": [
+      [
+        294.651,
+        313.071
+      ],
+      [
+        303.682,
+        369.425
+      ],
+      [
+        135.746,
+        396.338
+      ],
+      [
+        124.854,
+        328.371
+      ],
+      [
+        294.651,
+        313.071
+      ]
+    ],
+    "rawPoints": "294.651,313.071 303.682,369.425 135.746,396.338 124.854,328.371 294.651,313.071",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17829": {
+    "id": "lot-LWPOLYLINE17829",
+    "shapeIdx": "LWPOLYLINE17829",
+    "num": 13,
+    "manzana": "D",
+    "label": "Mz. D — Lote 13",
+    "areaM2": 87,
+    "areaStr": "87 m²",
+    "frente": 5.8,
+    "fondo": 15,
+    "frenteStr": "5.8 m",
+    "fondoStr": "15 m",
+    "cx": 246,
+    "cy": 544,
+    "type": "polygon",
+    "points": [
+      [
+        324.316,
+        498.175
+      ],
+      [
+        334.722,
+        563.111
+      ],
+      [
+        166.787,
+        590.024
+      ],
+      [
+        156.38,
+        525.089
+      ],
+      [
+        324.316,
+        498.175
+      ]
+    ],
+    "rawPoints": "324.316,498.175 334.722,563.111 166.787,590.024 156.38,525.089 324.316,498.175",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17830": {
+    "id": "lot-LWPOLYLINE17830",
+    "shapeIdx": "LWPOLYLINE17830",
+    "num": 14,
+    "manzana": "D",
+    "label": "Mz. D — Lote 14",
+    "areaM2": 87,
+    "areaStr": "87 m²",
+    "frente": 5.8,
+    "fondo": 15,
+    "frenteStr": "5.8 m",
+    "fondoStr": "15 m",
+    "cx": 235,
+    "cy": 479,
+    "type": "polygon",
+    "points": [
+      [
+        313.909,
+        433.24
+      ],
+      [
+        324.316,
+        498.175
+      ],
+      [
+        156.38,
+        525.089
+      ],
+      [
+        145.973,
+        460.154
+      ],
+      [
+        313.909,
+        433.24
+      ]
+    ],
+    "rawPoints": "313.909,433.24 324.316,498.175 156.38,525.089 145.973,460.154 313.909,433.24",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17831": {
+    "id": "lot-LWPOLYLINE17831",
+    "shapeIdx": "LWPOLYLINE17831",
+    "num": 15,
+    "manzana": "D",
+    "label": "Mz. D — Lote 15",
+    "areaM2": 85.5,
+    "areaStr": "85.5 m²",
+    "frente": 5.7,
+    "fondo": 15,
+    "frenteStr": "5.7 m",
+    "fondoStr": "15 m",
+    "cx": 225,
+    "cy": 415,
+    "type": "polygon",
+    "points": [
+      [
+        303.682,
+        369.425
+      ],
+      [
+        313.909,
+        433.24
+      ],
+      [
+        145.973,
+        460.154
+      ],
+      [
+        135.746,
+        396.338
+      ],
+      [
+        303.682,
+        369.425
+      ]
+    ],
+    "rawPoints": "303.682,369.425 313.909,433.24 145.973,460.154 135.746,396.338 303.682,369.425",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17832": {
+    "id": "lot-LWPOLYLINE17832",
+    "shapeIdx": "LWPOLYLINE17832",
+    "num": 9,
+    "manzana": "B",
+    "label": "Mz. B — Lote 09",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 1167,
+    "cy": 704,
+    "type": "polygon",
+    "points": [
+      [
+        1245.847,
+        659.387
+      ],
+      [
+        1255.715,
+        720.964
+      ],
+      [
+        1087.779,
+        747.877
+      ],
+      [
+        1077.911,
+        686.301
+      ],
+      [
+        1245.847,
+        659.387
+      ]
+    ],
+    "rawPoints": "1245.847,659.387 1255.715,720.964 1087.779,747.877 1077.911,686.301 1245.847,659.387",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17833": {
+    "id": "lot-LWPOLYLINE17833",
+    "shapeIdx": "LWPOLYLINE17833",
+    "num": 10,
+    "manzana": "B",
+    "label": "Mz. B — Lote 10",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 1157,
+    "cy": 642,
+    "type": "polygon",
+    "points": [
+      [
+        1235.978,
+        597.811
+      ],
+      [
+        1245.847,
+        659.387
+      ],
+      [
+        1077.911,
+        686.301
+      ],
+      [
+        1068.043,
+        624.724
+      ],
+      [
+        1235.978,
+        597.811
+      ]
+    ],
+    "rawPoints": "1235.978,597.811 1245.847,659.387 1077.911,686.301 1068.043,624.724 1235.978,597.811",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17834": {
+    "id": "lot-LWPOLYLINE17834",
+    "shapeIdx": "LWPOLYLINE17834",
+    "num": 11,
+    "manzana": "B",
+    "label": "Mz. B — Lote 11",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 1147,
+    "cy": 580,
+    "type": "polygon",
+    "points": [
+      [
+        1226.11,
+        536.234
+      ],
+      [
+        1235.978,
+        597.811
+      ],
+      [
+        1068.043,
+        624.724
+      ],
+      [
+        1058.174,
+        563.148
+      ],
+      [
+        1226.11,
+        536.234
+      ]
+    ],
+    "rawPoints": "1226.11,536.234 1235.978,597.811 1068.043,624.724 1058.174,563.148 1226.11,536.234",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17835": {
+    "id": "lot-LWPOLYLINE17835",
+    "shapeIdx": "LWPOLYLINE17835",
+    "num": 12,
+    "manzana": "B",
+    "label": "Mz. B — Lote 12",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 1137,
+    "cy": 519,
+    "type": "polygon",
+    "points": [
+      [
+        1216.242,
+        474.658
+      ],
+      [
+        1226.11,
+        536.234
+      ],
+      [
+        1058.174,
+        563.148
+      ],
+      [
+        1048.306,
+        501.571
+      ],
+      [
+        1216.242,
+        474.658
+      ]
+    ],
+    "rawPoints": "1216.242,474.658 1226.11,536.234 1058.174,563.148 1048.306,501.571 1216.242,474.658",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17836": {
+    "id": "lot-LWPOLYLINE17836",
+    "shapeIdx": "LWPOLYLINE17836",
+    "num": 1,
+    "manzana": "D",
+    "label": "Mz. D — Lote 01",
+    "areaM2": 90.3,
+    "areaStr": "90.3 m²",
+    "frente": 5.6,
+    "fondo": 15.1,
+    "frenteStr": "5.6 m",
+    "fondoStr": "15.1 m",
+    "cx": 374,
+    "cy": 1351,
+    "type": "polygon",
+    "points": [
+      [
+        452.245,
+        1296.43
+      ],
+      [
+        462.21,
+        1358.606
+      ],
+      [
+        297.39,
+        1404.965
+      ],
+      [
+        285.751,
+        1332.34
+      ],
+      [
+        452.245,
+        1296.43
+      ]
+    ],
+    "rawPoints": "452.245,1296.43 462.21,1358.606 297.39,1404.965 285.751,1332.34 452.245,1296.43",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17837": {
+    "id": "lot-LWPOLYLINE17837",
+    "shapeIdx": "LWPOLYLINE17837",
+    "num": 1,
+    "manzana": "E",
+    "label": "Mz. E — Lote 01",
+    "areaM2": 92.45,
+    "areaStr": "92.45 m²",
+    "frente": 6,
+    "fondo": 15.5,
+    "frenteStr": "6 m",
+    "fondoStr": "15.5 m",
+    "cx": 1274,
+    "cy": 1072,
+    "type": "polygon",
+    "points": [
+      [
+        1219.857,
+        995.677
+      ],
+      [
+        1285.931,
+        979.474
+      ],
+      [
+        1327.75,
+        1150.006
+      ],
+      [
+        1261.255,
+        1164.492
+      ],
+      [
+        1219.857,
+        995.677
+      ]
+    ],
+    "rawPoints": "1219.857,995.677 1285.931,979.474 1327.75,1150.006 1261.255,1164.492 1219.857,995.677",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17838": {
+    "id": "lot-LWPOLYLINE17838",
+    "shapeIdx": "LWPOLYLINE17838",
+    "num": 2,
+    "manzana": "E",
+    "label": "Mz. E — Lote 02",
+    "areaM2": 91.51,
+    "areaStr": "91.51 m²",
+    "frente": 6,
+    "fondo": 15.3,
+    "frenteStr": "6 m",
+    "fondoStr": "15.3 m",
+    "cx": 1208,
+    "cy": 1087,
+    "type": "polygon",
+    "points": [
+      [
+        1153.783,
+        1011.88
+      ],
+      [
+        1219.857,
+        995.677
+      ],
+      [
+        1261.255,
+        1164.492
+      ],
+      [
+        1194.76,
+        1178.978
+      ],
+      [
+        1153.783,
+        1011.88
+      ]
+    ],
+    "rawPoints": "1153.783,1011.88 1219.857,995.677 1261.255,1164.492 1194.76,1178.978 1153.783,1011.88",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17839": {
+    "id": "lot-LWPOLYLINE17839",
+    "shapeIdx": "LWPOLYLINE17839",
+    "num": 3,
+    "manzana": "E",
+    "label": "Mz. E — Lote 03",
+    "areaM2": 90.57,
+    "areaStr": "90.57 m²",
+    "frente": 6,
+    "fondo": 15.2,
+    "frenteStr": "6 m",
+    "fondoStr": "15.2 m",
+    "cx": 1141,
+    "cy": 1103,
+    "type": "polygon",
+    "points": [
+      [
+        1087.709,
+        1028.083
+      ],
+      [
+        1153.783,
+        1011.88
+      ],
+      [
+        1194.76,
+        1178.978
+      ],
+      [
+        1128.265,
+        1193.464
+      ],
+      [
+        1087.709,
+        1028.083
+      ]
+    ],
+    "rawPoints": "1087.709,1028.083 1153.783,1011.88 1194.76,1178.978 1128.265,1193.464 1087.709,1028.083",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17840": {
+    "id": "lot-LWPOLYLINE17840",
+    "shapeIdx": "LWPOLYLINE17840",
+    "num": 4,
+    "manzana": "E",
+    "label": "Mz. E — Lote 04",
+    "areaM2": 90.05,
+    "areaStr": "90.05 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1075,
+    "cy": 1119,
+    "type": "polygon",
+    "points": [
+      [
+        1021.636,
+        1044.286
+      ],
+      [
+        1087.709,
+        1028.083
+      ],
+      [
+        1128.265,
+        1193.464
+      ],
+      [
+        1062.143,
+        1209.471
+      ],
+      [
+        1021.636,
+        1044.286
+      ]
+    ],
+    "rawPoints": "1021.636,1044.286 1087.709,1028.083 1128.265,1193.464 1062.143,1209.471 1021.636,1044.286",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17841": {
+    "id": "lot-LWPOLYLINE17841",
+    "shapeIdx": "LWPOLYLINE17841",
+    "num": 5,
+    "manzana": "E",
+    "label": "Mz. E — Lote 05",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 1009,
+    "cy": 1135,
+    "type": "polygon",
+    "points": [
+      [
+        955.562,
+        1060.49
+      ],
+      [
+        1021.636,
+        1044.286
+      ],
+      [
+        1062.143,
+        1209.471
+      ],
+      [
+        996.07,
+        1225.674
+      ],
+      [
+        955.562,
+        1060.49
+      ]
+    ],
+    "rawPoints": "955.562,1060.49 1021.636,1044.286 1062.143,1209.471 996.07,1225.674 955.562,1060.49",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17842": {
+    "id": "lot-LWPOLYLINE17842",
+    "shapeIdx": "LWPOLYLINE17842",
+    "num": 6,
+    "manzana": "E",
+    "label": "Mz. E — Lote 06",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 943,
+    "cy": 1151,
+    "type": "polygon",
+    "points": [
+      [
+        889.488,
+        1076.693
+      ],
+      [
+        955.562,
+        1060.49
+      ],
+      [
+        996.07,
+        1225.674
+      ],
+      [
+        929.996,
+        1241.877
+      ],
+      [
+        889.488,
+        1076.693
+      ]
+    ],
+    "rawPoints": "889.488,1076.693 955.562,1060.49 996.07,1225.674 929.996,1241.877 889.488,1076.693",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17843": {
+    "id": "lot-LWPOLYLINE17843",
+    "shapeIdx": "LWPOLYLINE17843",
+    "num": 7,
+    "manzana": "E",
+    "label": "Mz. E — Lote 07",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 877,
+    "cy": 1167,
+    "type": "polygon",
+    "points": [
+      [
+        823.414,
+        1092.896
+      ],
+      [
+        889.488,
+        1076.693
+      ],
+      [
+        929.996,
+        1241.877
+      ],
+      [
+        863.922,
+        1258.08
+      ],
+      [
+        823.414,
+        1092.896
+      ]
+    ],
+    "rawPoints": "823.414,1092.896 889.488,1076.693 929.996,1241.877 863.922,1258.08 823.414,1092.896",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17844": {
+    "id": "lot-LWPOLYLINE17844",
+    "shapeIdx": "LWPOLYLINE17844",
+    "num": 8,
+    "manzana": "E",
+    "label": "Mz. E — Lote 08",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 811,
+    "cy": 1184,
+    "type": "polygon",
+    "points": [
+      [
+        757.341,
+        1109.099
+      ],
+      [
+        823.414,
+        1092.896
+      ],
+      [
+        863.922,
+        1258.08
+      ],
+      [
+        797.848,
+        1274.283
+      ],
+      [
+        757.341,
+        1109.099
+      ]
+    ],
+    "rawPoints": "757.341,1109.099 823.414,1092.896 863.922,1258.08 797.848,1274.283 757.341,1109.099",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17845": {
+    "id": "lot-LWPOLYLINE17845",
+    "shapeIdx": "LWPOLYLINE17845",
+    "num": 9,
+    "manzana": "E",
+    "label": "Mz. E — Lote 09",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 745,
+    "cy": 1200,
+    "type": "polygon",
+    "points": [
+      [
+        691.267,
+        1125.302
+      ],
+      [
+        757.341,
+        1109.099
+      ],
+      [
+        797.848,
+        1274.283
+      ],
+      [
+        731.775,
+        1290.487
+      ],
+      [
+        691.267,
+        1125.302
+      ]
+    ],
+    "rawPoints": "691.267,1125.302 757.341,1109.099 797.848,1274.283 731.775,1290.487 691.267,1125.302",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17846": {
+    "id": "lot-LWPOLYLINE17846",
+    "shapeIdx": "LWPOLYLINE17846",
+    "num": 10,
+    "manzana": "E",
+    "label": "Mz. E — Lote 10",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 678,
+    "cy": 1216,
+    "type": "polygon",
+    "points": [
+      [
+        625.193,
+        1141.505
+      ],
+      [
+        691.267,
+        1125.302
+      ],
+      [
+        731.775,
+        1290.487
+      ],
+      [
+        665.701,
+        1306.69
+      ],
+      [
+        625.193,
+        1141.505
+      ]
+    ],
+    "rawPoints": "625.193,1141.505 691.267,1125.302 731.775,1290.487 665.701,1306.69 625.193,1141.505",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17847": {
+    "id": "lot-LWPOLYLINE17847",
+    "shapeIdx": "LWPOLYLINE17847",
+    "num": 11,
+    "manzana": "E",
+    "label": "Mz. E — Lote 11",
+    "areaM2": 90,
+    "areaStr": "90 m²",
+    "frente": 6,
+    "fondo": 15,
+    "frenteStr": "6 m",
+    "fondoStr": "15 m",
+    "cx": 612,
+    "cy": 1232,
+    "type": "polygon",
+    "points": [
+      [
+        559.119,
+        1157.708
+      ],
+      [
+        625.193,
+        1141.505
+      ],
+      [
+        665.701,
+        1306.69
+      ],
+      [
+        599.627,
+        1322.893
+      ],
+      [
+        559.119,
+        1157.708
+      ]
+    ],
+    "rawPoints": "559.119,1157.708 625.193,1141.505 665.701,1306.69 599.627,1322.893 559.119,1157.708",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17848": {
+    "id": "lot-LWPOLYLINE17848",
+    "shapeIdx": "LWPOLYLINE17848",
+    "num": 12,
+    "manzana": "E",
+    "label": "Mz. E — Lote 12",
+    "areaM2": 88.1,
+    "areaStr": "88.1 m²",
+    "frente": 5.3,
+    "fondo": 15,
+    "frenteStr": "5.3 m",
+    "fondoStr": "15 m",
+    "cx": 550,
+    "cy": 1249,
+    "type": "polygon",
+    "points": [
+      [
+        501.19,
+        1171.914
+      ],
+      [
+        559.119,
+        1157.708
+      ],
+      [
+        599.627,
+        1322.893
+      ],
+      [
+        528.193,
+        1340.41
+      ],
+      [
+        501.19,
+        1171.914
+      ]
+    ],
+    "rawPoints": "501.19,1171.914 559.119,1157.708 599.627,1322.893 528.193,1340.41 501.19,1171.914",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17849": {
+    "id": "lot-LWPOLYLINE17849",
+    "shapeIdx": "LWPOLYLINE17849",
+    "num": 16,
+    "manzana": "C",
+    "label": "Mz. C — Lote 16",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 726,
+    "cy": 748,
+    "type": "polygon",
+    "points": [
+      [
+        805.066,
+        703.482
+      ],
+      [
+        814.934,
+        765.059
+      ],
+      [
+        646.999,
+        791.973
+      ],
+      [
+        637.13,
+        730.396
+      ],
+      [
+        805.066,
+        703.482
+      ]
+    ],
+    "rawPoints": "805.066,703.482 814.934,765.059 646.999,791.973 637.13,730.396 805.066,703.482",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17850": {
+    "id": "lot-LWPOLYLINE17850",
+    "shapeIdx": "LWPOLYLINE17850",
+    "num": 17,
+    "manzana": "C",
+    "label": "Mz. C — Lote 17",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 716,
+    "cy": 686,
+    "type": "polygon",
+    "points": [
+      [
+        795.198,
+        641.906
+      ],
+      [
+        805.066,
+        703.482
+      ],
+      [
+        637.13,
+        730.396
+      ],
+      [
+        627.262,
+        668.82
+      ],
+      [
+        795.198,
+        641.906
+      ]
+    ],
+    "rawPoints": "795.198,641.906 805.066,703.482 637.13,730.396 627.262,668.82 795.198,641.906",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17851": {
+    "id": "lot-LWPOLYLINE17851",
+    "shapeIdx": "LWPOLYLINE17851",
+    "num": 18,
+    "manzana": "C",
+    "label": "Mz. C — Lote 18",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 706,
+    "cy": 625,
+    "type": "polygon",
+    "points": [
+      [
+        785.329,
+        580.329
+      ],
+      [
+        795.198,
+        641.906
+      ],
+      [
+        627.262,
+        668.82
+      ],
+      [
+        617.393,
+        607.243
+      ],
+      [
+        785.329,
+        580.329
+      ]
+    ],
+    "rawPoints": "785.329,580.329 795.198,641.906 627.262,668.82 617.393,607.243 785.329,580.329",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17852": {
+    "id": "lot-LWPOLYLINE17852",
+    "shapeIdx": "LWPOLYLINE17852",
+    "num": 19,
+    "manzana": "C",
+    "label": "Mz. C — Lote 19",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 696,
+    "cy": 563,
+    "type": "polygon",
+    "points": [
+      [
+        775.461,
+        518.753
+      ],
+      [
+        785.329,
+        580.329
+      ],
+      [
+        617.393,
+        607.243
+      ],
+      [
+        607.525,
+        545.667
+      ],
+      [
+        775.461,
+        518.753
+      ]
+    ],
+    "rawPoints": "775.461,518.753 785.329,580.329 617.393,607.243 607.525,545.667 775.461,518.753",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17853": {
+    "id": "lot-LWPOLYLINE17853",
+    "shapeIdx": "LWPOLYLINE17853",
+    "num": 20,
+    "manzana": "C",
+    "label": "Mz. C — Lote 20",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 687,
+    "cy": 501,
+    "type": "polygon",
+    "points": [
+      [
+        765.593,
+        457.177
+      ],
+      [
+        775.461,
+        518.753
+      ],
+      [
+        607.525,
+        545.667
+      ],
+      [
+        597.657,
+        484.09
+      ],
+      [
+        765.593,
+        457.177
+      ]
+    ],
+    "rawPoints": "765.593,457.177 775.461,518.753 607.525,545.667 597.657,484.09 765.593,457.177",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17854": {
+    "id": "lot-LWPOLYLINE17854",
+    "shapeIdx": "LWPOLYLINE17854",
+    "num": 21,
+    "manzana": "C",
+    "label": "Mz. C — Lote 21",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 677,
+    "cy": 440,
+    "type": "polygon",
+    "points": [
+      [
+        755.724,
+        395.6
+      ],
+      [
+        765.593,
+        457.177
+      ],
+      [
+        597.657,
+        484.09
+      ],
+      [
+        587.788,
+        422.514
+      ],
+      [
+        755.724,
+        395.6
+      ]
+    ],
+    "rawPoints": "755.724,395.6 765.593,457.177 597.657,484.09 587.788,422.514 755.724,395.6",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17855": {
+    "id": "lot-LWPOLYLINE17855",
+    "shapeIdx": "LWPOLYLINE17855",
+    "num": 22,
+    "manzana": "C",
+    "label": "Mz. C — Lote 22",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 667,
+    "cy": 378,
+    "type": "polygon",
+    "points": [
+      [
+        745.856,
+        334.024
+      ],
+      [
+        755.724,
+        395.6
+      ],
+      [
+        587.788,
+        422.514
+      ],
+      [
+        577.92,
+        360.937
+      ],
+      [
+        745.856,
+        334.024
+      ]
+    ],
+    "rawPoints": "745.856,334.024 755.724,395.6 587.788,422.514 577.92,360.937 745.856,334.024",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17856": {
+    "id": "lot-LWPOLYLINE17856",
+    "shapeIdx": "LWPOLYLINE17856",
+    "num": 23,
+    "manzana": "C",
+    "label": "Mz. C — Lote 23",
+    "areaM2": 89.72,
+    "areaStr": "89.72 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 656,
+    "cy": 317,
+    "type": "polygon",
+    "points": [
+      [
+        735.988,
+        272.447
+      ],
+      [
+        745.856,
+        334.024
+      ],
+      [
+        577.92,
+        360.937
+      ],
+      [
+        566.326,
+        288.59
+      ],
+      [
+        735.988,
+        272.447
+      ]
+    ],
+    "rawPoints": "735.988,272.447 745.856,334.024 577.92,360.937 566.326,288.59 735.988,272.447",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17857": {
+    "id": "lot-LWPOLYLINE17857",
+    "shapeIdx": "LWPOLYLINE17857",
+    "num": 9,
+    "manzana": "C",
+    "label": "Mz. C — Lote 09",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 536,
+    "cy": 635,
+    "type": "polygon",
+    "points": [
+      [
+        614.702,
+        590.45
+      ],
+      [
+        624.57,
+        652.026
+      ],
+      [
+        456.635,
+        678.94
+      ],
+      [
+        446.766,
+        617.363
+      ],
+      [
+        614.702,
+        590.45
+      ]
+    ],
+    "rawPoints": "614.702,590.45 624.57,652.026 456.635,678.94 446.766,617.363 614.702,590.45",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17858": {
+    "id": "lot-LWPOLYLINE17858",
+    "shapeIdx": "LWPOLYLINE17858",
+    "num": 10,
+    "manzana": "C",
+    "label": "Mz. C — Lote 10",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 526,
+    "cy": 573,
+    "type": "polygon",
+    "points": [
+      [
+        604.834,
+        528.873
+      ],
+      [
+        614.702,
+        590.45
+      ],
+      [
+        446.766,
+        617.363
+      ],
+      [
+        436.898,
+        555.787
+      ],
+      [
+        604.834,
+        528.873
+      ]
+    ],
+    "rawPoints": "604.834,528.873 614.702,590.45 446.766,617.363 436.898,555.787 604.834,528.873",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17859": {
+    "id": "lot-LWPOLYLINE17859",
+    "shapeIdx": "LWPOLYLINE17859",
+    "num": 11,
+    "manzana": "C",
+    "label": "Mz. C — Lote 11",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 516,
+    "cy": 512,
+    "type": "polygon",
+    "points": [
+      [
+        594.965,
+        467.297
+      ],
+      [
+        604.834,
+        528.873
+      ],
+      [
+        436.898,
+        555.787
+      ],
+      [
+        427.03,
+        494.21
+      ],
+      [
+        594.965,
+        467.297
+      ]
+    ],
+    "rawPoints": "594.965,467.297 604.834,528.873 436.898,555.787 427.03,494.21 594.965,467.297",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17860": {
+    "id": "lot-LWPOLYLINE17860",
+    "shapeIdx": "LWPOLYLINE17860",
+    "num": 12,
+    "manzana": "C",
+    "label": "Mz. C — Lote 12",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 506,
+    "cy": 450,
+    "type": "polygon",
+    "points": [
+      [
+        585.097,
+        405.72
+      ],
+      [
+        594.965,
+        467.297
+      ],
+      [
+        427.03,
+        494.21
+      ],
+      [
+        417.161,
+        432.634
+      ],
+      [
+        585.097,
+        405.72
+      ]
+    ],
+    "rawPoints": "585.097,405.72 594.965,467.297 427.03,494.21 417.161,432.634 585.097,405.72",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17861": {
+    "id": "lot-LWPOLYLINE17861",
+    "shapeIdx": "LWPOLYLINE17861",
+    "num": 13,
+    "manzana": "C",
+    "label": "Mz. C — Lote 13",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 496,
+    "cy": 388,
+    "type": "polygon",
+    "points": [
+      [
+        575.229,
+        344.144
+      ],
+      [
+        585.097,
+        405.72
+      ],
+      [
+        417.161,
+        432.634
+      ],
+      [
+        407.293,
+        371.057
+      ],
+      [
+        575.229,
+        344.144
+      ]
+    ],
+    "rawPoints": "575.229,344.144 585.097,405.72 417.161,432.634 407.293,371.057 575.229,344.144",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17862": {
+    "id": "lot-LWPOLYLINE17862",
+    "shapeIdx": "LWPOLYLINE17862",
+    "num": 14,
+    "manzana": "C",
+    "label": "Mz. C — Lote 14",
+    "areaM2": 82.21,
+    "areaStr": "82.21 m²",
+    "frente": 5,
+    "fondo": 15,
+    "frenteStr": "5 m",
+    "fondoStr": "15 m",
+    "cx": 486,
+    "cy": 330,
+    "type": "polygon",
+    "points": [
+      [
+        566.326,
+        288.59
+      ],
+      [
+        575.229,
+        344.144
+      ],
+      [
+        407.293,
+        371.057
+      ],
+      [
+        396.529,
+        303.89
+      ],
+      [
+        566.326,
+        288.59
+      ]
+    ],
+    "rawPoints": "566.326,288.59 575.229,344.144 407.293,371.057 396.529,303.89 566.326,288.59",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17863": {
+    "id": "lot-LWPOLYLINE17863",
+    "shapeIdx": "LWPOLYLINE17863",
+    "num": 1,
+    "manzana": "C",
+    "label": "Mz. C — Lote 01",
+    "areaM2": 90.15,
+    "areaStr": "90.15 m²",
+    "frente": 13.8,
+    "fondo": 6.4,
+    "frenteStr": "13.8 m",
+    "fondoStr": "6.4 m",
+    "cx": 801,
+    "cy": 913,
+    "type": "polygon",
+    "points": [
+      [
+        824.803,
+        826.635
+      ],
+      [
+        849.606,
+        981.402
+      ],
+      [
+        778.892,
+        998.743
+      ],
+      [
+        753.15,
+        838.118
+      ],
+      [
+        824.803,
+        826.635
+      ]
+    ],
+    "rawPoints": "824.803,826.635 849.606,981.402 778.892,998.743 753.15,838.118 824.803,826.635",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17864": {
+    "id": "lot-LWPOLYLINE17864",
+    "shapeIdx": "LWPOLYLINE17864",
+    "num": 2,
+    "manzana": "C",
+    "label": "Mz. C — Lote 02",
+    "areaM2": 89.04,
+    "areaStr": "89.04 m²",
+    "frente": 6.1,
+    "fondo": 14.8,
+    "frenteStr": "6.1 m",
+    "fondoStr": "14.8 m",
+    "cx": 732,
+    "cy": 927,
+    "type": "polygon",
+    "points": [
+      [
+        684.856,
+        849.063
+      ],
+      [
+        753.15,
+        838.118
+      ],
+      [
+        778.892,
+        998.743
+      ],
+      [
+        711.493,
+        1015.271
+      ],
+      [
+        684.856,
+        849.063
+      ]
+    ],
+    "rawPoints": "684.856,849.063 753.15,838.118 778.892,998.743 711.493,1015.271 684.856,849.063",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17865": {
+    "id": "lot-LWPOLYLINE17865",
+    "shapeIdx": "LWPOLYLINE17865",
+    "num": 3,
+    "manzana": "C",
+    "label": "Mz. C — Lote 03",
+    "areaM2": 89.01,
+    "areaStr": "89.01 m²",
+    "frente": 5.9,
+    "fondo": 15.3,
+    "frenteStr": "5.9 m",
+    "fondoStr": "15.3 m",
+    "cx": 665,
+    "cy": 940,
+    "type": "polygon",
+    "points": [
+      [
+        618.801,
+        859.649
+      ],
+      [
+        684.856,
+        849.063
+      ],
+      [
+        711.493,
+        1015.271
+      ],
+      [
+        646.304,
+        1031.257
+      ],
+      [
+        618.801,
+        859.649
+      ]
+    ],
+    "rawPoints": "618.801,859.649 684.856,849.063 711.493,1015.271 646.304,1031.257 618.801,859.649",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17866": {
+    "id": "lot-LWPOLYLINE17866",
+    "shapeIdx": "LWPOLYLINE17866",
+    "num": 4,
+    "manzana": "C",
+    "label": "Mz. C — Lote 04",
+    "areaM2": 90.28,
+    "areaStr": "90.28 m²",
+    "frente": 5.8,
+    "fondo": 15.8,
+    "frenteStr": "5.8 m",
+    "fondoStr": "15.8 m",
+    "cx": 600,
+    "cy": 953,
+    "type": "polygon",
+    "points": [
+      [
+        553.866,
+        870.056
+      ],
+      [
+        618.801,
+        859.649
+      ],
+      [
+        646.304,
+        1031.257
+      ],
+      [
+        582.219,
+        1046.973
+      ],
+      [
+        553.866,
+        870.056
+      ]
+    ],
+    "rawPoints": "553.866,870.056 618.801,859.649 646.304,1031.257 582.219,1046.973 553.866,870.056",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17867": {
+    "id": "lot-LWPOLYLINE17867",
+    "shapeIdx": "LWPOLYLINE17867",
+    "num": 5,
+    "manzana": "C",
+    "label": "Mz. C — Lote 05",
+    "areaM2": 93.03,
+    "areaStr": "93.03 m²",
+    "frente": 5.8,
+    "fondo": 16.3,
+    "frenteStr": "5.8 m",
+    "fondoStr": "16.3 m",
+    "cx": 536,
+    "cy": 966,
+    "type": "polygon",
+    "points": [
+      [
+        488.931,
+        880.463
+      ],
+      [
+        553.866,
+        870.056
+      ],
+      [
+        582.219,
+        1046.973
+      ],
+      [
+        518.135,
+        1062.688
+      ],
+      [
+        488.931,
+        880.463
+      ]
+    ],
+    "rawPoints": "488.931,880.463 553.866,870.056 582.219,1046.973 518.135,1062.688 488.931,880.463",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17868": {
+    "id": "lot-LWPOLYLINE17868",
+    "shapeIdx": "LWPOLYLINE17868",
+    "num": 13,
+    "manzana": "B",
+    "label": "Mz. B — Lote 13",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 1127,
+    "cy": 457,
+    "type": "polygon",
+    "points": [
+      [
+        1206.373,
+        413.081
+      ],
+      [
+        1216.242,
+        474.658
+      ],
+      [
+        1048.306,
+        501.571
+      ],
+      [
+        1038.438,
+        439.995
+      ],
+      [
+        1206.373,
+        413.081
+      ]
+    ],
+    "rawPoints": "1206.373,413.081 1216.242,474.658 1048.306,501.571 1038.438,439.995 1206.373,413.081",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17869": {
+    "id": "lot-LWPOLYLINE17869",
+    "shapeIdx": "LWPOLYLINE17869",
+    "num": 14,
+    "manzana": "B",
+    "label": "Mz. B — Lote 14",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 1117,
+    "cy": 396,
+    "type": "polygon",
+    "points": [
+      [
+        1196.505,
+        351.505
+      ],
+      [
+        1206.373,
+        413.081
+      ],
+      [
+        1038.438,
+        439.995
+      ],
+      [
+        1028.569,
+        378.419
+      ],
+      [
+        1196.505,
+        351.505
+      ]
+    ],
+    "rawPoints": "1196.505,351.505 1206.373,413.081 1038.438,439.995 1028.569,378.419 1196.505,351.505",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17870": {
+    "id": "lot-LWPOLYLINE17870",
+    "shapeIdx": "LWPOLYLINE17870",
+    "num": 15,
+    "manzana": "B",
+    "label": "Mz. B — Lote 15",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 1108,
+    "cy": 334,
+    "type": "polygon",
+    "points": [
+      [
+        1186.637,
+        289.928
+      ],
+      [
+        1196.505,
+        351.505
+      ],
+      [
+        1028.569,
+        378.419
+      ],
+      [
+        1018.701,
+        316.842
+      ],
+      [
+        1186.637,
+        289.928
+      ]
+    ],
+    "rawPoints": "1186.637,289.928 1196.505,351.505 1028.569,378.419 1018.701,316.842 1186.637,289.928",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17871": {
+    "id": "lot-LWPOLYLINE17871",
+    "shapeIdx": "LWPOLYLINE17871",
+    "num": 16,
+    "manzana": "B",
+    "label": "Mz. B — Lote 16",
+    "areaM2": 83.37,
+    "areaStr": "83.37 m²",
+    "frente": 5,
+    "fondo": 15,
+    "frenteStr": "5 m",
+    "fondoStr": "15 m",
+    "cx": 1097,
+    "cy": 275,
+    "type": "polygon",
+    "points": [
+      [
+        1177.595,
+        233.508
+      ],
+      [
+        1186.637,
+        289.928
+      ],
+      [
+        1018.701,
+        316.842
+      ],
+      [
+        1007.798,
+        248.808
+      ],
+      [
+        1177.595,
+        233.508
+      ]
+    ],
+    "rawPoints": "1177.595,233.508 1186.637,289.928 1018.701,316.842 1007.798,248.808 1177.595,233.508",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17872": {
+    "id": "lot-LWPOLYLINE17872",
+    "shapeIdx": "LWPOLYLINE17872",
+    "num": 4,
+    "manzana": "B",
+    "label": "Mz. B — Lote 04",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 967,
+    "cy": 529,
+    "type": "polygon",
+    "points": [
+      [
+        1045.614,
+        484.778
+      ],
+      [
+        1055.483,
+        546.354
+      ],
+      [
+        887.547,
+        573.268
+      ],
+      [
+        877.679,
+        511.692
+      ],
+      [
+        1045.614,
+        484.778
+      ]
+    ],
+    "rawPoints": "1045.614,484.778 1055.483,546.354 887.547,573.268 877.679,511.692 1045.614,484.778",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17873": {
+    "id": "lot-LWPOLYLINE17873",
+    "shapeIdx": "LWPOLYLINE17873",
+    "num": 5,
+    "manzana": "B",
+    "label": "Mz. B — Lote 05",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 957,
+    "cy": 467,
+    "type": "polygon",
+    "points": [
+      [
+        1035.746,
+        423.201
+      ],
+      [
+        1045.614,
+        484.778
+      ],
+      [
+        877.679,
+        511.692
+      ],
+      [
+        867.81,
+        450.115
+      ],
+      [
+        1035.746,
+        423.201
+      ]
+    ],
+    "rawPoints": "1035.746,423.201 1045.614,484.778 877.679,511.692 867.81,450.115 1035.746,423.201",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17874": {
+    "id": "lot-LWPOLYLINE17874",
+    "shapeIdx": "LWPOLYLINE17874",
+    "num": 6,
+    "manzana": "B",
+    "label": "Mz. B — Lote 06",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 947,
+    "cy": 406,
+    "type": "polygon",
+    "points": [
+      [
+        1025.878,
+        361.625
+      ],
+      [
+        1035.746,
+        423.201
+      ],
+      [
+        867.81,
+        450.115
+      ],
+      [
+        857.942,
+        388.539
+      ],
+      [
+        1025.878,
+        361.625
+      ]
+    ],
+    "rawPoints": "1025.878,361.625 1035.746,423.201 867.81,450.115 857.942,388.539 1025.878,361.625",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17875": {
+    "id": "lot-LWPOLYLINE17875",
+    "shapeIdx": "LWPOLYLINE17875",
+    "num": 7,
+    "manzana": "B",
+    "label": "Mz. B — Lote 07",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 937,
+    "cy": 344,
+    "type": "polygon",
+    "points": [
+      [
+        1016.009,
+        300.049
+      ],
+      [
+        1025.878,
+        361.625
+      ],
+      [
+        857.942,
+        388.539
+      ],
+      [
+        848.074,
+        326.962
+      ],
+      [
+        1016.009,
+        300.049
+      ]
+    ],
+    "rawPoints": "1016.009,300.049 1025.878,361.625 857.942,388.539 848.074,326.962 1016.009,300.049",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17876": {
+    "id": "lot-LWPOLYLINE17876",
+    "shapeIdx": "LWPOLYLINE17876",
+    "num": 8,
+    "manzana": "B",
+    "label": "Mz. B — Lote 08",
+    "areaM2": 76.43,
+    "areaStr": "76.43 m²",
+    "frente": 4.6,
+    "fondo": 15,
+    "frenteStr": "4.6 m",
+    "fondoStr": "15 m",
+    "cx": 927,
+    "cy": 288,
+    "type": "polygon",
+    "points": [
+      [
+        1007.798,
+        248.808
+      ],
+      [
+        1016.009,
+        300.049
+      ],
+      [
+        848.074,
+        326.962
+      ],
+      [
+        838.001,
+        264.109
+      ],
+      [
+        1007.798,
+        248.808
+      ]
+    ],
+    "rawPoints": "1007.798,248.808 1016.009,300.049 848.074,326.962 838.001,264.109 1007.798,248.808",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17880": {
+    "id": "lot-LWPOLYLINE17880",
+    "shapeIdx": "LWPOLYLINE17880",
+    "num": 6,
+    "manzana": "A",
+    "label": "Mz. A — Lote 06",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 1456,
+    "cy": 791,
+    "type": "polygon",
+    "points": [
+      [
+        1535.494,
+        747.047
+      ],
+      [
+        1545.362,
+        808.623
+      ],
+      [
+        1377.426,
+        835.537
+      ],
+      [
+        1367.558,
+        773.961
+      ],
+      [
+        1535.494,
+        747.047
+      ]
+    ],
+    "rawPoints": "1535.494,747.047 1545.362,808.623 1377.426,835.537 1367.558,773.961 1535.494,747.047",
+    "transform": ""
+  },
+  "lot-LWPOLYLINE17881": {
+    "id": "lot-LWPOLYLINE17881",
+    "shapeIdx": "LWPOLYLINE17881",
+    "num": 16,
+    "manzana": "A",
+    "label": "Mz. A — Lote 16",
+    "areaM2": 82.5,
+    "areaStr": "82.5 m²",
+    "frente": 5.5,
+    "fondo": 15,
+    "frenteStr": "5.5 m",
+    "fondoStr": "15 m",
+    "cx": 1624,
+    "cy": 764,
+    "type": "polygon",
+    "points": [
+      [
+        1703.429,
+        720.133
+      ],
+      [
+        1713.298,
+        781.71
+      ],
+      [
+        1545.362,
+        808.623
+      ],
+      [
+        1535.494,
+        747.047
+      ],
+      [
+        1703.429,
+        720.133
+      ]
+    ],
+    "rawPoints": "1703.429,720.133 1713.298,781.71 1545.362,808.623 1535.494,747.047 1703.429,720.133",
+    "transform": ""
+  }
+}

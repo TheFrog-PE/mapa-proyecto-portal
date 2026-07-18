@@ -1,0 +1,31 @@
+{
+  "mzData": [
+    {
+      "name": "A",
+      "cx": 1504,
+      "cy": 633
+    },
+    {
+      "name": "B",
+      "cx": 1046,
+      "cy": 566
+    },
+    {
+      "name": "C",
+      "cx": 619,
+      "cy": 742
+    },
+    {
+      "name": "D",
+      "cx": 318,
+      "cy": 850
+    },
+    {
+      "name": "E",
+      "cx": 921,
+      "cy": 1217
+    }
+  ],
+  "pistas": "<g id=\"CALLES\">\n        <clipPath id=\"_clip3\">\n            <rect id=\"LWPOLYLINE17882\" serif:id=\"LWPOLYLINE\" x=\"73.426\" y=\"155.412\" width=\"1788.834\" height=\"1324.496\"/>\n        </clipPath>\n        <g clip-path=\"url(#_clip3)\">\n            <path d=\"M299.959,1404.832L518.246,1343.433L1120.781,1195.675L1353.418,1144.995L1413.88,1376.369L1372.859,1511.657L1212.346,1545.055L1120.781,1195.675\" style=\"fill:none;stroke:rgb(45,45,45);stroke-width:0.85px;stroke-dasharray:1.417,0.709;\"/>\n        </g>\n        <clipPath id=\"_clip4\">\n            <rect id=\"LWPOLYLINE17883\" serif:id=\"LWPOLYLINE\" x=\"73.426\" y=\"155.412\" width=\"1788.834\" height=\"1324.496\"/>\n        </clipPath>\n        <g clip-path=\"url(#_clip4)\">\n            <path d=\"M1633.369,1562.638L1580.147,1349.202L1556.046,1352.685L1502.37,1166.066L1814.129,1089.18L2043.605,1034.092\" style=\"fill:none;stroke:rgb(45,45,45);stroke-width:0.85px;stroke-dasharray:1.417,0.709;\"/>\n        </g>\n        <clipPath id=\"_clip5\">\n            <rect id=\"LWPOLYLINE17884\" serif:id=\"LWPOLYLINE\" x=\"73.426\" y=\"155.412\" width=\"1788.834\" height=\"1324.496\"/>\n        </clipPath>\n        <g clip-path=\"url(#_clip5)\">\n            <path d=\"M518.246,1343.433L571.332,1524.996L330.114,1592.791L299.959,1404.832\" style=\"fill:none;stroke:rgb(45,45,45);stroke-width:0.85px;stroke-dasharray:1.417,0.709;\"/>\n        </g>\n    </g>",
+  "veredas": "<g id=\"VEREDAS\">\n        <path id=\"LWPOLYLINE17885\" serif:id=\"LWPOLYLINE\" d=\"M1266.038,226.481L1375.431,903.776L1471.572,1074.95\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17886\" serif:id=\"LWPOLYLINE\" d=\"M1478.234,1077.575L1753.214,1011.591\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17887\" serif:id=\"LWPOLYLINE\" d=\"M1191.029,231.355L1293.777,872.479\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17888\" serif:id=\"LWPOLYLINE\" d=\"M1282.678,889.21L951.207,970.496\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17889\" serif:id=\"LWPOLYLINE\" d=\"M935.788,960.268L824.566,266.262\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17890\" serif:id=\"LWPOLYLINE\" d=\"M383.094,306.044L504.876,1065.939\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17891\" serif:id=\"LWPOLYLINE\" d=\"M520.295,1076.168L852.637,994.668\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17892\" serif:id=\"LWPOLYLINE\" d=\"M863.007,979.036L749.422,270.294\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17893\" serif:id=\"LWPOLYLINE\" d=\"M308.085,310.918L475.645,1356.453\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17894\" serif:id=\"LWPOLYLINE\" d=\"M514.758,1342.563L487.883,1174.866\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17895\" serif:id=\"LWPOLYLINE\" d=\"M499.097,1158.418L1282.887,966.211\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17896\" serif:id=\"LWPOLYLINE\" d=\"M1299.097,976.036L1340.965,1146.766\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"ARC119\" serif:id=\"ARC\" d=\"M1471.572,1074.95C1472.999,1077.164 1475.68,1078.22 1478.234,1077.575\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"ARC120\" serif:id=\"ARC\" d=\"M1299.146,976.233C1298.31,972.714 1296.099,969.677 1293.006,967.802C1289.912,965.927 1286.196,965.371 1282.69,966.259\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"ARC121\" serif:id=\"ARC\" d=\"M499.097,1158.418C491.693,1160.212 486.848,1167.318 487.883,1174.866\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"ARC122\" serif:id=\"ARC\" d=\"M504.876,1065.939C505.331,1069.46 507.292,1072.611 510.251,1074.573C513.209,1076.536 516.874,1077.117 520.295,1076.168\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"ARC123\" serif:id=\"ARC\" d=\"M851.766,994.882C859.406,993.26 864.341,985.82 862.865,978.151\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"ARC124\" serif:id=\"ARC\" d=\"M935.788,960.268C936.286,963.768 938.257,966.888 941.203,968.842C944.149,970.796 947.789,971.398 951.207,970.496\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"ARC125\" serif:id=\"ARC\" d=\"M1282.678,889.21C1290.271,887.519 1295.171,880.132 1293.777,872.479\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17897\" serif:id=\"LWPOLYLINE\" d=\"M1632.65,192.502L1761.846,998.657\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"ARC126\" serif:id=\"ARC\" d=\"M1753.214,1011.591C1758.874,1009.98 1762.53,1004.502 1761.846,998.657\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n        <path id=\"LWPOLYLINE17898\" serif:id=\"LWPOLYLINE\" d=\"M1410.267,1079.683L1415.732,1092.144L1394.967,1101.257L1389.497,1088.793L1410.267,1079.683\" style=\"fill:none;stroke:rgb(0,127,255);stroke-opacity:0.5;stroke-width:0.37px;\"/>\n    </g>"
+}
